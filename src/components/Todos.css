@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.container {
+  width: 400px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+input {
+  width: 220px;
+  padding: 8px;
+}
+
+.btn {
+  display: flex;
+  margin-left: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  margin: 10px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
